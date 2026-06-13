@@ -1,0 +1,50 @@
+.app { padding: 14px; }
+.app h1 { font-size: 15px; margin: 0 0 2px; }
+.app .sub { color: #888; font-size: 11px; margin: 0 0 12px; }
+
+.card {
+  border: 1px solid var(--border, #e3e3e3);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+@media (prefers-color-scheme: dark) { .card { --border: #3a3a3a; } }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 6px; width: 100%; padding: 9px 12px;
+  border: none; border-radius: 7px; cursor: pointer;
+  font-size: 13px; font-weight: 600; background: #2563eb; color: #fff;
+}
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.secondary { background: #4b5563; }
+.btn.success { background: #16a34a; }
+.btn.danger { background: #dc2626; }
+
+.dropzone {
+  border: 2px dashed #c5c5c5; border-radius: 8px; padding: 22px 12px;
+  text-align: center; color: #777; cursor: pointer;
+}
+.dropzone:hover { border-color: #2563eb; color: #2563eb; }
+
+.row { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; }
+.row .k { color: #888; }
+.row .v { font-weight: 600; text-align: right; word-break: break-word; }
+
+.pill { font-size: 10px; padding: 2px 6px; border-radius: 999px; font-weight: 700; }
+.pill.filled { background: #dcfce7; color: #166534; }
+.pill.skipped-prefilled { background: #e0e7ff; color: #3730a3; }
+.pill.low-confidence { background: #fef9c3; color: #854d0e; }
+.pill.failed { background: #fee2e2; color: #991b1b; }
+
+.result { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid #eee; }
+.result .lbl { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.result .val { color: #555; font-size: 11px; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.error { background: #fee2e2; color: #991b1b; padding: 8px; border-radius: 6px; font-size: 12px; margin-bottom: 10px; }
+.muted { color: #888; font-size: 11px; }
+.steps { font-size: 11px; color: #555; margin: 0 0 8px; }
+.steps .active { color: #2563eb; font-weight: 700; }
+.spinner { width: 14px; height: 14px; border: 2px solid #fff6; border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+label.toggle { display: flex; align-items: center; gap: 6px; font-size: 12px; margin: 8px 0; cursor: pointer; }
